@@ -29,8 +29,8 @@
       "count": 52
     }
   },
-  "ship_record_count": 82,
-  "ship_total": 3156,
+  "ship_record_count": 83,
+  "ship_total": 3196,
   "stock_snapshot": {
     "age_days": 25,
     "age_warning": "대표 제공 기준일 2026-11-14 (25일 경과) — 실측일시 미확인. 오늘 실측이나 실시간 두수라는 뜻이 아닙니다.",
@@ -91,8 +91,8 @@
     "stock_time": null
   },
   "target_pigs": 5200,
-  "updated": "17:20",
+  "updated": "18:20",
   "window_end": "2026-12-09",
   "window_start": "2026-04-22",
-  "_synced": "2026-12-09 17:20:21"
+  "_synced": "2026-12-09 18:20:19"
 }
