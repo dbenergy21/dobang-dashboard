@@ -3,8 +3,8 @@
   "base_total": 5072,
   "current_total": 4691,
   "date": "2026-12-30",
-  "death_record_count": 614,
-  "death_total": 657,
+  "death_record_count": 0,
+  "death_total": 0,
   "delta": -381,
   "sections": {
     "beef": {
@@ -29,8 +29,8 @@
       "count": 52
     }
   },
-  "ship_record_count": 90,
-  "ship_total": 3469,
+  "ship_record_count": 0,
+  "ship_total": 0,
   "stock_snapshot": {
     "age_days": 46,
     "age_warning": "대표 제공 기준일 2026-11-14 (46일 경과) — 실측일시 미확인. 오늘 실측이나 실시간 두수라는 뜻이 아닙니다.",
@@ -91,8 +91,8 @@
     "stock_time": null
   },
   "target_pigs": 5200,
-  "updated": "02:20",
+  "updated": "03:20",
   "window_end": "2026-12-30",
   "window_start": "2026-04-22",
-  "_synced": "2026-12-30 02:20:18"
+  "_synced": "2026-12-30 03:20:16"
 }
